@@ -1490,7 +1490,14 @@
         "sticky": true,
         "bgcolor": "var(--mx-site-bg, #ffffff)",
         "color": "var(--mx-site-text, #16181d)",
-        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #16181d) 12%, transparent)"
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #16181d) 12%, transparent)",
+        "logoimg": "",
+        "logo_acik": "logo-acik.svg",
+        "cta": {
+          "tr": "Demo iste",
+          "en": "Request a demo",
+          "ar": "اطلب عرضًا"
+        }
       },
       "data": [],
       "veri": {
@@ -1740,7 +1747,7 @@
       "name": "Değer Not Kâğıdı — noktalı panoya iliştirilmiş notlar",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -2886,7 +2893,7 @@
       "local": "body",
       "desing": {
         "img": "saas-ekip-alani.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "stil": "cerceve-ofset",
         "name": {
           "tr": "Bulut Panel",
@@ -3136,7 +3143,11 @@
       "desing": {
         "max": "1200px",
         "bgcolor": "var(--mx-site-primary, #2563eb)",
-        "text": "var(--mx-site-primary-contrast, #ffffff)",
+        "text": {
+          "tr": "Demo için formu doldurun; iki iş günü içinde dönüş yaparız. Bu demo sitede veri saklanmaz.",
+          "en": "Fill in the form for a demo; we reply within two business days. No data is stored on this demo site.",
+          "ar": "املأ النموذج لطلب عرض؛ نردّ خلال يومي عمل. لا تُحفظ أي بيانات في هذا الموقع التجريبي."
+        },
         "btn1Url": "teklif-al",
         "btn2Url": "hizmetler",
         "number": "903420210101",
